@@ -1,0 +1,38 @@
+{
+  "to_addrs": ["joao.ti@atibrasil.com.br", "jvictoratv@gmail.com"],
+
+  "renotify_minutes": 60,
+
+  
+    "smtp": {
+      "host": "smtp.gmail.com",
+      "port": 587,
+      "use_starttls": true,
+      "use_ssl": false,
+      "from_addr": "suporte.atibrasil@gmail.com",
+      "username": "Suporte - Tecnologia da Informação",
+      "password": "zilirdcfamyfnlwy"
+    },
+
+
+  "monitors": [
+    {
+      "label": "NFe Sefaz PR",
+      "doc": "NF-e",
+      "uf": "PR",
+      "worker_id": "sefaz_nfe_envio_pr"
+    },
+    {
+      "label": "NFe Sefaz SC",
+      "doc": "NF-e",
+      "uf": "SC",
+      "worker_id": "sefaz_nfe_envio_sc"
+    },
+    {
+      "label": "NFe Sefaz SP",
+      "doc": "NF-e",
+      "uf": "SP",
+      "worker_id": "sefaz_nfe_envio_sp"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "sefaz_nfe_envio_pr": {
+    "last_category": "normal",
+    "was_down": false
+  },
+  "sefaz_nfce_envio_pr": {
+    "last_category": "normal",
+    "was_down": false
+  },
+  "sefaz_cte_envio_pr": {
+    "last_category": "normal",
+    "was_down": false
+  },
+  "sefaz_nfe_envio_sc": {
+    "last_category": "normal",
+    "was_down": false
+  },
+  "sefaz_nfe_envio_sp": {
+    "last_category": "muito_lento",
+    "was_down": true
+  }
+}
